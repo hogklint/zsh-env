@@ -39,7 +39,7 @@ then
 fi
 export PAGER=less
 export LESS=-Xr
-export HISTSIZE=2000000
+export HISTSIZE=200000000
 export SAVEHIST=2000000
 export HISTFILE=~/.zhistory
 export HISTORY_IGNORE="*___BEGIN___COMMAND_OUTPUT_MARKER___*"
