@@ -89,6 +89,7 @@ PATHS=(
   "$HOME/.krew/bin"
   "$HOME/local/argocd"
   "$HOME/.config/yarn/global/node_modules/.bin"
+  "$HOME/.local/share/mise/shims"
   "$GOPATH/bin"
 )
 for p in ${PATHS[@]};
