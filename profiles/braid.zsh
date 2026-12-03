@@ -91,5 +91,5 @@ function pullpr()
 
 function pg()
 {
-  psql postgres://postgres:postgres@localhost:5432/te-ctl -c 'set search_path to "tenant-656459406cc7746e89ccf489";' -c "$@"
+  psql postgres://postgres:postgres@localhost:5432/${POSTGRES_DATABASE} -c 'set search_path to "tenant-656459406cc7746e89ccf489";' -c "$@"
 }
