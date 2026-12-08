@@ -24,8 +24,6 @@ then
 fi
 export PATH=$PATH:$HOME/.pulumi/bin
 
-source /usr/share/autojump/autojump.sh
-
 if command -v docker &> /dev/null
 then
   source <(docker completion zsh)

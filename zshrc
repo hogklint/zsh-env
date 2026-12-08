@@ -7,6 +7,15 @@ elif [ -e "$HOME/.nix-profile/etc/profile.d/nix.sh" ]; then
   source "$HOME/.nix-profile/etc/profile.d/nix.sh"
 fi
 
+if [ -e /usr/share/autojump/autojump.sh ];
+then
+  source /usr/share/autojump/autojump.sh
+elif [ -e "$HOME/.nix-profile/share/autojump/autojump.zsh" ];
+then
+  source "$HOME/.nix-profile/share/autojump/autojump.zsh"
+fi
+
+
 
 alias ls='ls --color=auto'
 alias grep='grep --colour=auto'
