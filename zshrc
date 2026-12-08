@@ -1,6 +1,6 @@
 ##!/bin/zsh
 
-source $HOME/.zsh/colors
+source $HOME/.config/zsh/colors
 
 alias ls='ls --color=auto'
 alias grep='grep --colour=auto'
@@ -135,7 +135,7 @@ export RIPGREP_CONFIG_PATH=$HOME/.config/ripgreprc
 
 
 # Git
-source $HOME/.zsh/completion/git
+source $HOME/.config/zsh/completion/git
 #GIT_PS1_SHOWUPSTREAM=auto
 #GIT_PS1_SHOWUNTRACKEDFILES=true
 #GIT_PS1_SHOWDIRTYSTATE=true
@@ -218,15 +218,15 @@ function a()
 #
 
 DIST=`cat /etc/os-release | grep NAME | grep -Eo "Arch|Gentoo" | head -1`
-if [[ -f "$HOME/.zsh/profiles/$DIST.zsh" ]]
+if [[ -f "$HOME/.config/zsh/profiles/$DIST.zsh" ]]
 then
-  source $HOME/.zsh/profiles/$DIST.zsh 2> /dev/null
+  source $HOME/.config/zsh/profiles/$DIST.zsh 2> /dev/null
 fi
 
 HOST=`hostname`
-if [[ -f "$HOME/.zsh/profiles/$HOST.zsh" ]]
+if [[ -f "$HOME/.config/zsh/profiles/$HOST.zsh" ]]
 then
-  source $HOME/.zsh/profiles/$HOST.zsh 2> /dev/null
+  source $HOME/.config/zsh/profiles/$HOST.zsh 2> /dev/null
 fi
 
 
