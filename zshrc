@@ -1,6 +1,12 @@
 ##!/bin/zsh
 
 source $HOME/.config/zsh/colors
+if [ -e /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh ]; then
+  source /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
+elif [ -e "$HOME/.nix-profile/etc/profile.d/nix.sh" ]; then
+  source "$HOME/.nix-profile/etc/profile.d/nix.sh"
+fi
+
 
 alias ls='ls --color=auto'
 alias grep='grep --colour=auto'
@@ -110,12 +116,6 @@ export PATH
 if [ -d "$HOME/local/lib" ];
 then
   export LD_LIBRARY_PATH="$HOME/local/lib:$LD_LIBRARY_PATH"
-fi
-
-if [ -e /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh ]; then
-  source /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
-elif [ -e "$HOME/.nix-profile/etc/profile.d/nix.sh" ]; then
-  source "$HOME/.nix-profile/etc/profile.d/nix.sh"
 fi
 
 if command -v kubectl &>/dev/null;
