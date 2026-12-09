@@ -1,8 +1,6 @@
 export prompt_color="$fg_brown"
 export TURBO_UI=0
 
-# fd -> fdfind in Mint
-alias fd=fdfind
 alias aga='ag --hidden --ignore node_modules'
 alias suspend='slock &; systemctl suspend'
 alias p='cd $HOME/te/calendar-integration'
