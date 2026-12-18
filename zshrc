@@ -15,6 +15,9 @@ then
   source "$HOME/.nix-profile/share/autojump/autojump.zsh"
 fi
 
+if [ -e "$HOME/.nix-profile/share/zsh/site-functions" ]; then
+  fpath=(~/.nix-profile/share/zsh/site-functions $fpath)
+fi
 
 
 alias ls='ls --color=auto'
